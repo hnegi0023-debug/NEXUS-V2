@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090014;color:#f4eaff;font-family:Arial,Helvetica,sans-serif;touch-action:none}
+canvas{position:fixed;inset:0;display:block;width:100%;height:100%;z-index:0}
+#loading{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at center,#250044 0%,#090014 68%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;letter-spacing:4px;color:#f05cff}
+#loading strong{font-size:32px;text-shadow:0 0 14px #c000ff,0 0 30px #ff36d7}
+#loading small{font-size:10px;color:#d6a8ff;letter-spacing:2px}
+#hud{position:fixed;z-index:5;top:0;left:0;right:0;padding:18px;pointer-events:none;text-shadow:0 0 10px #a900ff}
+.brand{font-size:20px;font-weight:900;letter-spacing:3px}
+.brand span{font-size:10px;color:#f05cff;font-weight:600;letter-spacing:1.5px}
+.stats{display:flex;gap:10px;margin-top:12px}
+.stat{min-width:76px;padding:8px 10px;border:1px solid #d34cff77;background:#170626cc;border-radius:8px;box-shadow:0 0 14px #9c00ff22}
+.stat small{display:block;font-size:9px;letter-spacing:1.5px;color:#c58be8}
+.stat b{display:block;margin-top:4px;font-size:17px;color:#fff0ff}
+#status{display:inline-block;margin-top:10px;padding:8px 10px;border:1px solid #ed4cff88;border-radius:6px;background:#170626dd;font-size:10px;letter-spacing:1px;color:#f3baff}
+#message{position:fixed;z-index:8;top:42%;left:50%;transform:translate(-50%,-50%);max-width:90%;padding:12px 16px;border:1px solid #ff53e8;background:#190525ee;color:#ffe2ff;text-align:center;font-size:12px;letter-spacing:1px;border-radius:8px;box-shadow:0 0 22px #dc00ff66;opacity:0;transition:opacity .2s;pointer-events:none}
+#controls{position:fixed;z-index:6;left:0;right:0;bottom:0;padding:18px 22px 26px;display:flex;align-items:flex-end;justify-content:space-between;pointer-events:none}
+#joystick{width:116px;height:116px;border:2px solid #e04cffaa;border-radius:50%;background:#220735bb;display:grid;place-items:center;pointer-events:auto;touch-action:none;box-shadow:0 0 22px #c000ff44,inset 0 0 18px #9b00ff22}
+#stick{width:48px;height:48px;border-radius:50%;background:#d52cffcc;border:2px solid #ffd5ff;box-shadow:0 0 18px #e000ff;transform:translate(0,0)}
+.actions{display:flex;flex-direction:column;gap:10px;pointer-events:auto}
+button{min-width:78px;padding:13px 16px;border:1px solid #f05cff;background:#210833e8;color:#ffe3ff;border-radius:8px;font-weight:800;letter-spacing:1.5px;box-shadow:0 0 16px #d000ff33}
+button:active{background:#7500a8}
+@media(min-width:800px){#controls{padding:22px 32px}#joystick{width:130px;height:130px}}
