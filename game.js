@@ -244,3 +244,4 @@ addEventListener('resize',()=>{
 });
 animate();
 setTimeout(()=>loading.style.display='none',1200);
+                                                                
